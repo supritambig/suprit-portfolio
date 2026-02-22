@@ -471,11 +471,31 @@ body {
 
 /* Responsive */
 @media (max-width: 900px) {
-  .hero { flex-direction: column; padding-top: 8rem; }
-  .hero-visual { display: none; }
+  .hero { 
+    flex-direction: column; 
+    padding-top: 8rem;
+    text-align: center;
+  }
+
+  .hero-visual { 
+    display: flex;
+    justify-content: center;
+    margin-top: 2rem;
+  }
+
+  .photo-wrapper {
+    width: 280px;
+    height: 320px;
+  }
+
   .projects-layout { grid-template-columns: 1fr; }
   .project-tabs { flex-direction: row; overflow-x: auto; }
-  .project-tab { flex-direction: row; align-items: center; gap: 1rem; min-width: 160px; }
+  .project-tab { 
+    flex-direction: row; 
+    align-items: center; 
+    gap: 1rem; 
+    min-width: 160px; 
+  }
   .code-block { width: 100%; }
 }
 @media (max-width: 600px) {
